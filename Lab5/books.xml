@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/css" href="books.css"?>
+<!DOCTYPE bookstore [
+<!ELEMENT bookstore (book+)>
+<!ELEMENT book (title, author, year, price, ISBN)>
+<!ELEMENT title (#PCDATA)>
+<!ELEMENT author (#PCDATA)>
+<!ELEMENT year (#PCDATA)>
+<!ELEMENT price (#PCDATA)>
+<!ELEMENT ISBN (#PCDATA)>
+]>
+<bookstore>
+    <book>
+        <title>Title : XML Basics</title>
+        <author>Author : Avi Jash</author>
+        <year>Year : 2023</year>
+        <price>Price : 29.99</price>
+        <ISBN>ISBN : 978-3-16-148410-0</ISBN>
+    </book>
+    <book>
+        <title>Title : Advanced XML Techniques</title>
+        <author>Author : John Doe</author>
+        <year>Year : 2022</year>
+        <price>Price : 35.50</price>
+        <ISBN>ISBN : 978-3-16-148410-1</ISBN>
+    </book>
+    <book>
+        <title>Title : Mastering XSLT</title>
+        <author>Author : Jane Smith</author>
+        <year>Year : 2021</year>
+        <price>Price : 45.00</price>
+        <ISBN>ISBN : 978-3-16-148410-2</ISBN>
+    </book>
+    <book>
+        <title>Title : XPath in Action</title>
+        <author>Author : Tom Brown</author>
+        <year>Year : 2020</year>
+        <price>Price : 39.99</price>
+        <ISBN>ISBN : 978-3-16-148410-3</ISBN>
+    </book>
+    <book>
+        <title>Title : XML for Beginners</title>
+        <author>Author : Lucy Green</author>
+        <year>Year : 2019</year>
+        <price>Price : 25.75</price>
+        <ISBN>ISBN : 978-3-16-148410-4</ISBN>
+    </book>
+</bookstore>

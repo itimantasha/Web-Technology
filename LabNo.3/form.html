@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Registration Form</title>
+    <style>
+        body {
+            background-color: LightSkyBlue;
+            font-family: Arial, sans-serif;
+        }
+        .container {
+            width: 400px;
+            margin: auto;
+            background: white;
+            padding: 20px;
+            margin-top: 50px;
+            border-radius: 10px;
+            box-shadow: 0px 0px 10px gray;
+        }
+        h2 {
+            text-align: center;
+            color: darkblue;
+        }
+        label {
+            display: block;
+            margin-top: 10px;
+            font-weight: bold;
+        }
+        input, select, textarea {
+            width: 100%;
+            padding: 8px;
+            margin-top: 5px;
+            border-radius: 5px;
+            border: 1px solid gray;
+        }
+        .btn {
+            margin-top: 15px;
+            display: flex;
+            justify-content: space-between;
+        }
+        input[type=submit], input[type=reset] {
+            width: 48%;
+            background: darkblue;
+            color: white;
+            border: none;
+            cursor: pointer;
+            font-size: 16px;
+        }
+        input[type=reset] {
+            background: crimson;
+        }
+    </style>
+
+    <script>
+        function validateForm() {
+            let fname = document.forms["regForm"]["firstname"].value;
+            let lname = document.forms["regForm"]["lastname"].value;
+            let email = document.forms["regForm"]["email"].value;
+            let phone = document.forms["regForm"]["phone"].value;
+            let password = document.forms["regForm"]["password"].value;
+            let repass = document.forms["regForm"]["repass"].value;
+
+            if (fname == "" || lname == "" || email == "" || phone == "" || password == "" || repass == "") {
+                alert("All fields must be filled out!");
+                return false;
+            }
+
+            if (!email.includes("@")) {
+                alert("Enter a valid email address");
+                return false;
+            }
+
+            if (phone.length != 10 || isNaN(phone)) {
+                alert("Enter a valid 10-digit phone number");
+                return false;
+            }
+
+            if (password.length < 6) {
+                alert("Password must be at least 6 characters");
+                return false;
+            }
+
+            if (password != repass) {
+                alert("Passwords do not match");
+                return false;
+            }
+
+            alert("Registration Successful!");
+            return true;
+        }
+    </script>
+</head>
+<body>
+
+    <div class="container">
+        <h2>Student Registration Form</h2>
+        <form name="regForm" onsubmit="return validateForm()">
+            <label>First Name:</label>
+            <input type="text" name="firstname">
+
+            <label>Last Name:</label>
+            <input type="text" name="lastname">
+
+            <label>Email:</label>
+            <input type="text" name="email">
+
+            <label>Phone:</label>
+            <input type="text" name="phone">
+
+            <label>Password:</label>
+            <input type="password" name="password">
+
+            <label>Re-type Password:</label>
+            <input type="password" name="repass">
+
+            <div class="btn">
+                <input type="submit" value="Register">
+                <input type="reset" value="Reset">
+            </div>
+        </form>
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Institute – Departments</title>
+<style>
+  :root {
+    --red: #e53935;
+    --black: #111;
+    --blue: #1e66d1;
+    --light: #f6f7fb;
+    --white: #fff;
+  }
+
+  body { margin:0; font-family:Arial; background:var(--light); color:var(--black); }
+  a { color:inherit; text-decoration:none; }
+
+  header { background:linear-gradient(90deg,var(--black),var(--blue)); color:var(--white); padding:20px; text-align:center; }
+  nav { background:var(--red); display:flex; justify-content:center; flex-wrap:wrap; gap:8px; padding:10px; }
+  nav a { color:var(--white); padding:6px 12px; border-radius:6px; }
+  nav a:hover { background:var(--white); color:var(--red); }
+
+  .notice { background:#ffe6e6; border-left:6px solid var(--red); margin:16px auto; padding:10px; max-width:1000px; }
+
+  .container { max-width:1000px; margin:16px auto; padding:0 16px; }
+  .section-title { margin:16px 0 10px; border-bottom:3px solid var(--blue); }
+
+  .grid { display:block; } 
+
+
+  footer { background:var(--black); color:var(--white); text-align:center; padding:12px; }
+</style>
+
+
+</head>
+<body>
+
+  <header>
+    <h1>Pranveer Singh Institute of Technology</h1>
+    <p>Kanpur, Uttar Pradesh • AICTE Approved</p>
+  </header>
+
+  
+  <nav aria-label="Primary">
+    <a href="#about">About</a>
+    <a href="#departments">Departments</a>
+    <a href="#admissions">Admissions</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+
+  <div class="notice" role="status">
+    <strong>Placements:</strong> Record offers in North India • Highest package: ₹51 LPA • Internship & career support available.
+  </div>
+
+  <main class="container">
+   
+    <section id="about">
+      <h2 class="section-title">About the Institute</h2>
+      <p>
+        PSIT is a premier institute offering undergraduate and postgraduate programs with modern labs,
+        experienced faculty, and strong industry connect. 
+    
+    </section>
+
+   
+    <section id="departments">
+  <h2 class="section-title">Departments</h2>
+  <div class="grid">
+   
+    <div class="card accent-blue">
+      <h3>Computer Science & Engineering (CSE)</h3>
+      <p>Focus: AI/ML, Data Science, Software Engineering.</p>
+    </div>
+
+    <!-- IT -->
+    <div class="card accent-red">
+      <h3>Information Technology (IT)</h3>
+      <p>Focus: Cloud, Cyber Security, Full-Stack Development.</p>
+    </div>
+
+    <!-- ECE -->
+    <div class="card accent-blue">
+      <h3>Electronics & Communication (ECE)</h3>
+      <p>Focus: VLSI, Embedded Systems, Communication.</p>
+    </div>
+
+    <!-- ME -->
+    <div class="card accent-black">
+      <h3>Mechanical Engineering (ME)</h3>
+      <p>Focus: CAD/CAM, Robotics, Industrial Design.</p>
+    </div>
+
+    <!-- MBA -->
+    <div class="card accent-red">
+      <h3>Master of Business Administration (MBA)</h3>
+      <p>Focus: Marketing, Finance, HR, Analytics.</p>
+    </div>
+
+    <!-- MCA / CA -->
+    <div class="card accent-blue">
+      <h3>Computer Applications (BCA/MCA)</h3>
+      <p>Focus: Application Development, Databases, UX.</p>
+    </div>
+  </div>
+</section>
+
+
+    <section id="admissions">
+      <h2 class="section-title">Admissions</h2>
+      <p>Eligibility and intake as per university norms. For details, contact the admissions office.</p>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact">
+      <h2 class="section-title">Contact</h2>
+      <p><strong>Phone:</strong> +91-7670 998 888</p>
+      <p><strong>Address:</strong> Kanpur–Agra–Delhi National Highway (NH-19), Bhauti, Kanpur – 209305</p>
+      <p><strong>Email:</strong> info@example.edu</p>
+    </section>
+  </main>
+
+  <footer>
+    © 2025 PSIT
+  </footer>
+</body>
+</html>
